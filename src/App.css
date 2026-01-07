@@ -1,0 +1,13 @@
+ul{
+    display: flex;
+    justify-content: space-around;
+    background-color: aqua;
+    list-style-type: none;
+    padding: 10px;
+}
+ul li{
+    font-size: 25px;
+}
+.xy{
+    text-decoration: none;
+}
